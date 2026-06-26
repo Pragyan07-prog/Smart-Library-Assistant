@@ -1,0 +1,9 @@
+streamlit==1.32.0
+easyocr==1.7.1
+langchain==0.1.12
+faiss-cpu==1.8.0
+sentence-transformers==2.5.1
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.1.post1
+python-dotenv==1.0.1
